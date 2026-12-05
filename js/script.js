@@ -70,7 +70,7 @@ if (fotoBesar) {
     var nama = tombol.getAttribute('aria-label');
     var isi = fotoBesar.querySelector('.foto-isi');
     var kotak = fotoBesar.querySelector('.foto-kosong');
-    isi.style.backgroundImage = "url('images/" + file + "')";
+    isi.style.backgroundImage = "url('../images/" + file + "')";
     kotak.querySelector('strong').textContent = nama;
     kotak.querySelector('.nama-file').textContent = 'images/' + file;
     fotoBesar.setAttribute('aria-label', nama);
